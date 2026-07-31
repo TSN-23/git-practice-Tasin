@@ -1,11 +1,19 @@
 def add(a,b):
-    return a+b
+    if type(a) and type(b) is not int:
+        raise ValueError("Both arguments must be integers.")
+    else:return a+b
 
 def subtract(a,b):
-    return a-b
+    if type(a) and type(b) is not int:
+        raise ValueError("Both arguments must be integers.")
+    else:
+     return a-b
 
 def multiply(a,b):
-    return a*b
+    if type(a) and type(b) is not int:
+        raise ValueError("Both arguments must be integers.")
+    else:
+        return a*b
 
 def divide(a,b):
     if b == 0:
